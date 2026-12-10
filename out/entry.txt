@@ -1,0 +1,1 @@
+Green in staging, my Friday 4:59 PM deploy dropped the users table in prod—and the restore console lists every nightly backup since 2023 as 0 bytes.

@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 STORY = (
-    "My Friday 4:59 PM deploy triggered a production-only bug that dropped "
-    "the users table, and the restore console just showed every nightly "
-    "backup since 2023 is 0 bytes."
+    "Green in staging, my Friday 4:59 PM deploy dropped the users table "
+    "in prod—and the restore console lists every nightly backup since "
+    "2023 as 0 bytes."
 )
 
 
